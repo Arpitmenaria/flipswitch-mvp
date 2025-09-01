@@ -1,0 +1,11 @@
+{
+  "/page": "app/page.js",
+  "/dashboard/flags/page": "app/dashboard/flags/page.js",
+  "/signin/page": "app/signin/page.js",
+  "/dashboard/logs/page": "app/dashboard/logs/page.js",
+  "/dashboard/flags/new/page": "app/dashboard/flags/new/page.js",
+  "/api/flags/route": "app/api/flags/route.js",
+  "/api/flags/stream/route": "app/api/flags/stream/route.js",
+  "/api/logs/route": "app/api/logs/route.js",
+  "/api/evaluate/route": "app/api/evaluate/route.js"
+}
