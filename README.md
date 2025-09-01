@@ -81,4 +81,3 @@ A Vitest harness is included; add tests under `tests/` and run `npm test`.
 4. Show Audit Logs updating
 5. Show realtime: editing a flag triggers a toast + table refresh
 
-Good luck! 🚀
